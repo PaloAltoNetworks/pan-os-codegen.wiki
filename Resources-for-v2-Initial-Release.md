@@ -77,14 +77,14 @@
 
 # Objects
 
-- [x] panos_service_object
+- [x] panos_service
 - [x] panos_service_group
 - [x] panos_administrative_tag
 - [x] panos_address_group
 - [x] panos_ip_tag
 - [x] panos_custom_url_category
-- [x] panos_address_object
-- [x] panos_address_objects
+- [x] panos_address
+- [x] panos_addresses
 ---
 - [ ] panos_dag_tags (related to panos_ip_tag)
 - [ ] panos_user_tag
@@ -124,13 +124,13 @@
 
 - [x] panos_device_group
 - [x] panos_device_group_parent
-- [x] panos_panorama_template
-- [x] panos_panorama_template_stack
-- [x] panos_panorama_template_variable
+- [x] panos_template
+- [x] panos_template_stack
+- [x] panos_template_variable
 ---
-- [ ] panos_panorama_template_entry
+- [ ] panos_template_entry
 - [ ] panos_device_group_entry
-- [ ] panos_panorama_template_stack_entry
+- [ ] panos_template_stack_entry
 - [ ] panos_vm_auth_key
 
 
