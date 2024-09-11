@@ -28,7 +28,7 @@
 # Network
 
 - [x] panos_ethernet_interface
-- [x] panos_management_profile
+- [x] panos_interface_management_profile
 - [x] panos_virtual_router
 - [x] panos_zone
 ---
