@@ -91,7 +91,6 @@
 - [ ] panos_antivirus_security_profile
 - [ ] panos_url_filtering_security_profile
 - [ ] panos_vulnerability_security_profile
-- [ ] panos_wildfire_analysis_security_profile
 - [ ] panos_security_profile_group
 ---
 - [ ] panos_dag_tags (related to panos_ip_tag)
@@ -109,6 +108,7 @@
 - [ ] panos_dos_protection_profile
 - [ ] panos_log_forwarding_profile
 - [ ] panos_file_blocking_security_profile
+- [ ] panos_wildfire_analysis_security_profile
 
 # Policy
 
