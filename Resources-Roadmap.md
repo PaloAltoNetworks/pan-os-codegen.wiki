@@ -4,9 +4,11 @@
 - [x] panos_dns_settings
 - [x] panos_ntp_settings
 ---
-- [ ] panos_telemetry
 - [ ] panos_certificate_import
 - [ ] panos_certificate_profile
+- [ ] panos_ssl_decrypt (we need to discuss if we need this to be changed to something else)
+---
+- [ ] panos_telemetry
 - [ ] panos_email_server_profile
 - [ ] panos_http_server_profile
 - [ ] panos_snmptrap_server_profile
@@ -18,7 +20,6 @@
 - [ ] panos_saml_profile
 - [ ] panos_local_user_db_group
 - [ ] panos_local_user_db_user
-- [ ] panos_ssl_decrypt
 - [ ] panos_ssl_decrypt_exclude_certificate_entry
 - [ ] panos_ssl_decrypt_trusted_root_ca_entry
 - [ ] panos_ssl_tls_service_profile
@@ -86,6 +87,13 @@
 - [x] panos_address
 - [x] panos_addresses
 ---
+- [ ] panos_anti_spyware_security_profile
+- [ ] panos_antivirus_security_profile
+- [ ] panos_url_filtering_security_profile
+- [ ] panos_vulnerability_security_profile
+- [ ] panos_wildfire_analysis_security_profile
+- [ ] panos_security_profile_group
+---
 - [ ] panos_dag_tags (related to panos_ip_tag)
 - [ ] panos_user_tag
 - [ ] panos_userid_login (discuss naming of this resource)
@@ -95,18 +103,12 @@
 - [ ] panos_application_signature
 - [ ] panos_dynamic_user_group
 - [ ] panos_authentication_profile
-- [ ] panos_anti_spyware_security_profile
-- [ ] panos_antivirus_security_profile
 - [ ] panos_custom_data_pattern_object
 - [ ] panos_custom_url_category_entry
 - [ ] panos_data_filtering_security_profile
 - [ ] panos_dos_protection_profile
-- [ ] panos_file_blocking_security_profile
-- [ ] panos_url_filtering_security_profile
-- [ ] panos_vulnerability_security_profile
-- [ ] panos_wildfire_analysis_security_profile
-- [ ] panos_security_profile_group
 - [ ] panos_log_forwarding_profile
+- [ ] panos_file_blocking_security_profile
 
 # Policy
 
@@ -115,10 +117,12 @@
 ---
 - [ ] panos_nat_policy
 - [ ] panos_nat_policy_rules
-- [ ] panos_pbf_policy
-- [ ] panos_pbf_policy_rules
 - [ ] panos_decryption_policy
 - [ ] panos_decryption_policy_rules
+---
+- [ ] panos_pbf_policy
+- [ ] panos_pbf_policy_rules
+
 
 # Panorama
 
@@ -135,6 +139,8 @@
 
 
 # Plugins
-
+---
+- [ ] [panos_aws_cloudngfw](https://docs.paloaltonetworks.com/plugins/vm-series-and-panorama-plugins-release-notes/panorama-plugin-for-aws/aws-plugin-200) (Scope to be discussed)
+---
 - [ ] panos_vm_information_source
 - [ ] panos_aws_cloud_watch
