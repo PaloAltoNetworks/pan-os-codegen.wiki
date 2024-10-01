@@ -6,7 +6,7 @@
 ---
 - [ ] panos_certificate_import
 - [ ] panos_certificate_profile
-- [ ] panos_ssl_decrypt (we need to discuss if we need this to be changed to something else)
+- [ ] panos_ssl_decrypt (allows user to set trust and untrust certificates in /ssl-decrypt settings)
 ---
 - [ ] panos_telemetry
 - [ ] panos_email_server_profile
