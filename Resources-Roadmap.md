@@ -4,7 +4,7 @@
 - [x] panos_dns_settings
 - [x] panos_ntp_settings
 ---
-- [ ] panos_certificate_import
+- [ ] panos_certificate_import (limited to type `local`)
 - [ ] panos_certificate_profile
 - [ ] panos_ssl_decrypt (allows user to set trust and untrust certificates in /ssl-decrypt settings)
 ---
