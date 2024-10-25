@@ -115,8 +115,8 @@
 - [x] panos_security_policy (This will manage the entire policy, will get ride of any existing ones not managed by Terraform)
 - [x] panos_security_policy_rules (This will manage N number of rules within the policy)
 ---
-- [ ] panos_nat_policy
-- [ ] panos_nat_policy_rules
+- [x] panos_nat_policy
+- [x] panos_nat_policy_rules
 - [ ] panos_decryption_policy
 - [ ] panos_decryption_policy_rules
 ---
