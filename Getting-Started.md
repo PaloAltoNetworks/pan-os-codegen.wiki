@@ -48,7 +48,7 @@ location = {
 
 // Panorama Managed Firewall
 location = {
-    from_panorama_shared = false
+    from_panorama_shared = {}
 }
 
 location = {
@@ -86,7 +86,7 @@ location = {
 
 // Common (Panorama or NGFW)
 location = {
-    shared = true
+    shared = {}
 }
 ```
 
