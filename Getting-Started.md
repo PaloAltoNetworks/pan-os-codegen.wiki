@@ -4,9 +4,6 @@
 > The new pango SDK and Terraform provider is auto-generated via [pan-os-codegen](https://github.com/PaloAltoNetworks/pan-os-codegen)
 > To contribute new resources, please update the [spec files](https://github.com/PaloAltoNetworks/pan-os-codegen/tree/main/specs).
 
-> [!CAUTION]
-> Provider v2 is currently in its alpha stage and is not recommended for production use. Based on the feedback received during the alpha and beta testing phases, the schemas and features are subject to change. We would like to encourage users to proceed with caution.
-
 For details on supported resources and data sources in the initial versions of v2, which do not yet have feature parity with v1, please refer to the [Resources Roadmap](https://github.com/PaloAltoNetworks/pan-os-codegen/wiki/Resources-Roadmap).
 
 ## Version Compatibility
